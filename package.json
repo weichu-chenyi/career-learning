@@ -1,0 +1,23 @@
+{
+  "name": "job-path-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --configLoader runner",
+    "build": "vite build --configLoader runner",
+    "build:pwa": "npm run build && node scripts/build-pwa.mjs",
+    "preview:pwa": "vite preview --configLoader runner --host 127.0.0.1 --outDir pwa-dist",
+    "check": "node scripts/check-build.mjs",
+    "check:pwa": "node scripts/check-pwa.mjs",
+    "test:core": "node scripts/test-core.mjs && node scripts/test-spiderweb.mjs && node --test scripts/test-qualification.mjs && node --test scripts/test-application.mjs scripts/test-planning.mjs scripts/test-pwa-behavior.mjs scripts/test-insights.mjs scripts/test-preferences.mjs"
+  },
+  "dependencies": {
+    "@dagrejs/dagre": "^1.1.5",
+    "d3": "^7.9.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

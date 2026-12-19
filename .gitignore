@@ -1,0 +1,17 @@
+node_modules/
+.npm-cache/
+dist/
+pwa-dist/
+coverage/
+.scratch/
+.openai/
+.sites-runtime/
+.env
+.env.*
+!.env.example
+*.log
+*.local
+*.bak
+.DS_Store
+.idea/
+.vscode/
